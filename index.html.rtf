@@ -1,0 +1,339 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2709
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red255\green255\blue255;\red109\green109\blue109;\red236\green241\blue247;\red251\green0\blue7;
+\red0\green0\blue0;\red42\green42\blue42;\red107\green0\blue1;\red0\green0\blue255;\red77\green80\blue85;
+\red19\green118\blue70;\red9\green60\blue148;\red111\green14\blue195;\red14\green110\blue109;\red164\green69\blue11;
+\red24\green112\blue43;}
+{\*\expandedcolortbl;;\cssrgb\c50196\c50196\c50196;\cssrgb\c94118\c95686\c97647;\cssrgb\c100000\c0\c0;
+\cssrgb\c0\c0\c0;\cssrgb\c21961\c21961\c21961;\cssrgb\c50196\c0\c0;\cssrgb\c0\c0\c100000;\cssrgb\c37255\c38824\c40784;
+\cssrgb\c3529\c52549\c34510;\cssrgb\c1569\c31765\c64706;\cssrgb\c51765\c18824\c80784;\cssrgb\c0\c50196\c50196;\cssrgb\c70980\c34902\c3137;
+\cssrgb\c9412\c50196\c21961;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!DOCTYPE\cf4 \strokec4  html\cf2 \strokec2 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 <\cf7 \strokec7 html\cf0 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf8 \strokec8 "en"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf7 \strokec7 head\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     \cf6 \strokec6 <\cf7 \strokec7 meta\cf0 \strokec5  \cf4 \strokec4 charset\cf6 \strokec6 =\cf8 \strokec8 "UTF-8"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 meta\cf0 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "viewport"\cf0 \strokec5  \cf4 \strokec4 content\cf6 \strokec6 =\cf8 \strokec8 "width=device-width, initial-scale=1.0"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 title\cf6 \strokec6 >\cf0 \strokec5 Gravitational Force Vector Calculator\cf6 \strokec6 </\cf7 \strokec7 title\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf9 \strokec9 <!-- Load Tailwind CSS via CDN -->\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 script\cf0 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf8 \strokec8 "https://cdn.tailwindcss.com"\cf6 \strokec6 ></\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 style\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 /* Custom scrollbar for the object list */\cf0 \cb1 \strokec5 \
+\cb3         \cf7 \strokec7 .object-list-container::-webkit-scrollbar\cf0 \strokec5  \{\cb1 \
+\cb3             \cf4 \strokec4 width:\cf0 \strokec5  \cf10 \strokec10 6px\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\cb3         \cf7 \strokec7 .object-list-container::-webkit-scrollbar-thumb\cf0 \strokec5  \{\cb1 \
+\cb3             \cf4 \strokec4 background-color:\cf0 \strokec5  \cf11 \strokec11 #3b82f6\cf0 \strokec5 ;\cb1 \
+\cb3             \cf4 \strokec4 border-radius:\cf0 \strokec5  \cf10 \strokec10 3px\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\cb3         \cf7 \strokec7 .object-list-container::-webkit-scrollbar-track\cf0 \strokec5  \{\cb1 \
+\cb3             \cf4 \strokec4 background-color:\cf0 \strokec5  \cf11 \strokec11 #1f2937\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 style\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf7 \strokec7 head\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf7 \strokec7 body\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-gray-900 text-gray-100 font-sans p-4 min-h-screen"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "max-w-4xl mx-auto"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 header\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-center mb-8"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 h1\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-4xl font-extrabold text-blue-400"\cf6 \strokec6 >\cf0 \strokec5 Cosmic Force Calculator\cf6 \strokec6 </\cf7 \strokec7 h1\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-gray-400 mt-2"\cf6 \strokec6 >\cf0 \strokec5 Calculate the net gravitational force vector acting on you from Earth, Moon, Sun, and custom objects.\cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 header\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3         \cf9 \strokec9 <!-- Main Grid Layout -->\cf0 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "grid grid-cols-1 lg:grid-cols-3 gap-6"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3             \cf9 \strokec9 <!-- COLUMN 1: Person & Fixed Objects -->\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "lg:col-span-1 space-y-6"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf9 \strokec9 <!-- Person Parameters -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-gray-800 p-4 rounded-xl shadow-lg border border-blue-600/50"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 h2\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xl font-bold mb-3 text-blue-300"\cf6 \strokec6 >\cf0 \strokec5 Your Parameters\cf6 \strokec6 </\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "space-y-3"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "personMass"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-sm font-medium text-gray-400"\cf6 \strokec6 >\cf0 \strokec5 Your Mass (kg)\cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 input\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "number"\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "personMass"\cf0 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf8 \strokec8 "75"\cf0 \strokec5  \cf4 \strokec4 min\cf6 \strokec6 =\cf8 \strokec8 "1"\cf0 \strokec5  \cf4 \strokec4 step\cf6 \strokec6 =\cf8 \strokec8 "any"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full mt-1 p-2 bg-gray-700 border border-gray-600 rounded-lg focus:ring-blue-500 focus:border-blue-500"\cf0 \strokec5  \cf4 \strokec4 oninput\cf6 \strokec6 =\cf8 \strokec8 "runSimulation()"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "personAltitude"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-sm font-medium text-gray-400"\cf6 \strokec6 >\cf0 \strokec5 Altitude (meters above sea level)\cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 input\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "number"\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "personAltitude"\cf0 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf8 \strokec8 "100"\cf0 \strokec5  \cf4 \strokec4 min\cf6 \strokec6 =\cf8 \strokec8 "0"\cf0 \strokec5  \cf4 \strokec4 step\cf6 \strokec6 =\cf8 \strokec8 "any"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full mt-1 p-2 bg-gray-700 border border-gray-600 rounded-lg focus:ring-blue-500 focus:border-blue-500"\cf0 \strokec5  \cf4 \strokec4 oninput\cf6 \strokec6 =\cf8 \strokec8 "runSimulation()"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf9 \strokec9 <!-- Fixed Objects List (for display) -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-gray-800 p-4 rounded-xl shadow-lg border border-gray-600"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 h2\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xl font-bold mb-3 text-gray-300"\cf6 \strokec6 >\cf0 \strokec5 Fixed Major Influences\cf6 \strokec6 </\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 ul\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "fixedObjectsList"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "space-y-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf9 \strokec9 <!-- Fixed objects populated by JS -->\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 ul\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3             \cf9 \strokec9 <!-- COLUMN 2: Custom Object Input -->\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "lg:col-span-2 space-y-6"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf9 \strokec9 <!-- Add Custom Object Form -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-gray-800 p-4 rounded-xl shadow-lg border border-green-600/50"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 h2\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xl font-bold mb-4 text-green-300"\cf6 \strokec6 >\cf0 \strokec5 Add Custom Object (Meters)\cf6 \strokec6 </\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "grid grid-cols-2 gap-4"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "col-span-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "objName"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-sm font-medium text-gray-400"\cf6 \strokec6 >\cf0 \strokec5 Object Name\cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 input\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "text"\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "objName"\cf0 \strokec5  \cf4 \strokec4 placeholder\cf6 \strokec6 =\cf8 \strokec8 "e.g., Truck, Mountain, Anchor"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full mt-1 p-2 bg-gray-700 border border-gray-600 rounded-lg focus:ring-green-500 focus:border-green-500"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "col-span-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "objMass"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-sm font-medium text-gray-400"\cf6 \strokec6 >\cf0 \strokec5 Mass (kg)\cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 input\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "number"\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "objMass"\cf0 \strokec5  \cf4 \strokec4 min\cf6 \strokec6 =\cf8 \strokec8 "0.1"\cf0 \strokec5  \cf4 \strokec4 step\cf6 \strokec6 =\cf8 \strokec8 "any"\cf0 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf8 \strokec8 "1000"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full mt-1 p-2 bg-gray-700 border border-gray-600 rounded-lg focus:ring-green-500 focus:border-green-500"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf9 \strokec9 <!-- Position Inputs -->\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "col-span-2 text-sm text-gray-400 -mb-2"\cf6 \strokec6 >\cf0 \strokec5 Position relative to you (0,0,0):\cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "objX"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-sm font-medium text-gray-400"\cf6 \strokec6 >\cf0 \strokec5 X (m - Front/Back)\cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 input\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "number"\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "objX"\cf0 \strokec5  \cf4 \strokec4 step\cf6 \strokec6 =\cf8 \strokec8 "any"\cf0 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf8 \strokec8 "10"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full mt-1 p-2 bg-gray-700 border border-gray-600 rounded-lg focus:ring-green-500 focus:border-green-500"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "objY"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-sm font-medium text-gray-400"\cf6 \strokec6 >\cf0 \strokec5 Y (m - Left/Right)\cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 input\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "number"\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "objY"\cf0 \strokec5  \cf4 \strokec4 step\cf6 \strokec6 =\cf8 \strokec8 "any"\cf0 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf8 \strokec8 "0"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full mt-1 p-2 bg-gray-700 border border-gray-600 rounded-lg focus:ring-green-500 focus:border-green-500"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 label\cf0 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf8 \strokec8 "objZ"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "block text-sm font-medium text-gray-400"\cf6 \strokec6 >\cf0 \strokec5 Z (m - Up/Down)\cf6 \strokec6 </\cf7 \strokec7 label\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 input\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "number"\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "objZ"\cf0 \strokec5  \cf4 \strokec4 step\cf6 \strokec6 =\cf8 \strokec8 "any"\cf0 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf8 \strokec8 "0"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full mt-1 p-2 bg-gray-700 border border-gray-600 rounded-lg focus:ring-green-500 focus:border-green-500"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "addObjectBtn"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full mt-4 bg-green-600 hover:bg-green-700 text-white font-bold py-2 rounded-lg transition duration-150 shadow-md shadow-green-700/50"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         Add Object\cb1 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3             \cf9 \strokec9 <!-- COLUMN 3: Results and Custom Object List (on larger screens, these push below) -->\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "lg:col-span-3 space-y-6"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf9 \strokec9 <!-- Custom Object List -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-gray-800 p-4 rounded-xl shadow-lg border border-gray-600"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 h2\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xl font-bold mb-3 text-gray-300"\cf6 \strokec6 >\cf0 \strokec5 Custom Objects Added\cf6 \strokec6 </\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "customObjectsContainer"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "object-list-container max-h-60 overflow-y-auto pr-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "noCustomObjects"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-gray-500 italic"\cf6 \strokec6 >\cf0 \strokec5 No custom objects added yet.\cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf9 \strokec9 <!-- Custom objects populated by JS -->\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3                 \cf9 \strokec9 <!-- Results -->\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-gray-800 p-6 rounded-xl shadow-2xl border border-red-600/70 text-center"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 h2\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-2xl font-bold mb-4 text-red-300"\cf6 \strokec6 >\cf0 \strokec5 NET FORCE RESULTS\cf6 \strokec6 </\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "grid grid-cols-1 md:grid-cols-2 gap-4 text-left"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-gray-700 p-4 rounded-lg"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-sm text-gray-400"\cf6 \strokec6 >\cf0 \strokec5 Magnitude (|F|)\cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "netForceMagnitude"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-3xl font-extrabold text-red-500"\cf6 \strokec6 >\cf0 \strokec5 0.000 N\cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-gray-700 p-4 rounded-lg"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-sm text-gray-400"\cf6 \strokec6 >\cf0 \strokec5 Vector (Fx, Fy, Fz)\cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "netForceVector"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-lg font-mono text-red-500"\cf6 \strokec6 >\cf0 \strokec5 (0.000, 0.000, 0.000) N\cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         (\cf12 \strokec12 function\cf0 \strokec5 () \{\cb1 \
+\cb3         \cf9 \strokec9 // --- 1. PHYSICAL CONSTANTS ---\cf0 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf0 \strokec5  \cf13 \strokec13 G\cf0 \strokec5  = \cf14 \strokec14 6.67430e-11\cf0 \strokec5 ;  \cf9 \strokec9 // Gravitational Constant (N * m^2 / kg^2)\cf0 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf0 \strokec5  \cf13 \strokec13 R_EARTH\cf0 \strokec5  = \cf14 \strokec14 6.371e6\cf0 \strokec5 ;  \cf9 \strokec9 // Average Radius of Earth (m)\cf0 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf0 \strokec5  \cf13 \strokec13 M_EARTH\cf0 \strokec5  = \cf14 \strokec14 5.972e24\cf0 \strokec5 ; \cf9 \strokec9 // Mass of Earth (kg)\cf0 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf0 \strokec5  \cf13 \strokec13 M_MOON\cf0 \strokec5  = \cf14 \strokec14 7.348e22\cf0 \strokec5 ;  \cf9 \strokec9 // Mass of Moon (kg)\cf0 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf0 \strokec5  \cf13 \strokec13 M_SUN\cf0 \strokec5  = \cf14 \strokec14 1.989e30\cf0 \strokec5 ;   \cf9 \strokec9 // Mass of Sun (kg)\cf0 \cb1 \strokec5 \
+\
+\cb3         \cf9 \strokec9 // --- 2. DATA STORAGE ---\cf0 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 // Array for user-added objects\cf0 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf0 \strokec5  customObjects = [];\cb1 \
+\
+\cb3         \cf9 \strokec9 // Fixed celestial objects (simplified positions relative to the person at (0, 0, 0))\cf0 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf0 \strokec5  getFixedObjects = (altitude) => \{\cb1 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  \cf13 \strokec13 R_MOON_AVG\cf0 \strokec5  = \cf14 \strokec14 3.844e8\cf0 \strokec5 ;\cb1 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  \cf13 \strokec13 R_SUN_AVG\cf0 \strokec5  = \cf14 \strokec14 1.496e11\cf0 \strokec5 ;\cb1 \
+\cb3             \cb1 \
+\cb3             \cf9 \strokec9 // Earth's center is directly below the person\cf0 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  earthZ = -(\cf13 \strokec13 R_EARTH\cf0 \strokec5  + altitude);\cb1 \
+\
+\cb3             \cf12 \strokec12 return\cf0 \strokec5  [\cb1 \
+\cb3                 \{ name: \cf15 \strokec15 'Earth (Primary)'\cf0 \strokec5 , mass: \cf13 \strokec13 M_EARTH\cf0 \strokec5 , pos: [\cf14 \strokec14 0.0\cf0 \strokec5 , \cf14 \strokec14 0.0\cf0 \strokec5 , earthZ], color: \cf15 \strokec15 'blue'\cf0 \strokec5  \},\cb1 \
+\cb3                 \cf9 \strokec9 // Moon/Sun positions are greatly simplified for calculation demo\cf0 \cb1 \strokec5 \
+\cb3                 \{ name: \cf15 \strokec15 'Moon'\cf0 \strokec5 , mass: \cf13 \strokec13 M_MOON\cf0 \strokec5 , pos: [\cf13 \strokec13 R_MOON_AVG\cf0 \strokec5  * \cf14 \strokec14 0.7\cf0 \strokec5 , \cf13 \strokec13 R_MOON_AVG\cf0 \strokec5  * \cf14 \strokec14 0.5\cf0 \strokec5 , \cf13 \strokec13 R_MOON_AVG\cf0 \strokec5  * \cf14 \strokec14 0.5\cf0 \strokec5 ], color: \cf15 \strokec15 'yellow'\cf0 \strokec5  \},\cb1 \
+\cb3                 \{ name: \cf15 \strokec15 'Sun'\cf0 \strokec5 , mass: \cf13 \strokec13 M_SUN\cf0 \strokec5 , pos: [\cf13 \strokec13 R_SUN_AVG\cf0 \strokec5  * \cf14 \strokec14 0.2\cf0 \strokec5 , \cf13 \strokec13 R_SUN_AVG\cf0 \strokec5  * \cf14 \strokec14 0.9\cf0 \strokec5 , \cf13 \strokec13 R_SUN_AVG\cf0 \strokec5  * \cf14 \strokec14 0.4\cf0 \strokec5 ], color: \cf15 \strokec15 'orange'\cf0 \strokec5  \},\cb1 \
+\cb3             ];\cb1 \
+\cb3         \};\cb1 \
+\
+\cb3         \cf9 \strokec9 // --- 3. CORE CALCULATION FUNCTION ---\cf0 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 function\cf0 \strokec5  calculateGravitationalForce(mPerson, mObject, posVector) \{\cb1 \
+\cb3             \cf9 \strokec9 // Calculate magnitude of the position vector (distance r)\cf0 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  rMagnitude = \cf13 \strokec13 Math\cf0 \strokec5 .sqrt(posVector[\cf14 \strokec14 0\cf0 \strokec5 ]**\cf14 \strokec14 2\cf0 \strokec5  + posVector[\cf14 \strokec14 1\cf0 \strokec5 ]**\cf14 \strokec14 2\cf0 \strokec5  + posVector[\cf14 \strokec14 2\cf0 \strokec5 ]**\cf14 \strokec14 2\cf0 \strokec5 );\cb1 \
+\cb3             \cb1 \
+\cb3             \cf12 \strokec12 if\cf0 \strokec5  (rMagnitude === \cf14 \strokec14 0\cf0 \strokec5 ) \{\cb1 \
+\cb3                 \cf12 \strokec12 return\cf0 \strokec5  [\cf14 \strokec14 0.0\cf0 \strokec5 , \cf14 \strokec14 0.0\cf0 \strokec5 , \cf14 \strokec14 0.0\cf0 \strokec5 ];\cb1 \
+\cb3             \}\cb1 \
+\cb3             \cb1 \
+\cb3             \cf9 \strokec9 // Magnitude of the force: F = G * m1 * m2 / r^2\cf0 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  \cf13 \strokec13 FMagnitude\cf0 \strokec5  = (\cf13 \strokec13 G\cf0 \strokec5  * mPerson * mObject) / (rMagnitude**\cf14 \strokec14 2\cf0 \strokec5 );\cb1 \
+\cb3             \cb1 \
+\cb3             \cf9 \strokec9 // Unit vector for direction (Force is attractive, from person towards object)\cf0 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  rUnitVector = [\cb1 \
+\cb3                 posVector[\cf14 \strokec14 0\cf0 \strokec5 ] / rMagnitude,\cb1 \
+\cb3                 posVector[\cf14 \strokec14 1\cf0 \strokec5 ] / rMagnitude,\cb1 \
+\cb3                 posVector[\cf14 \strokec14 2\cf0 \strokec5 ] / rMagnitude\cb1 \
+\cb3             ];\cb1 \
+\cb3             \cb1 \
+\cb3             \cf9 \strokec9 // Force vector: F = FMagnitude * unit_vector\cf0 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  \cf13 \strokec13 FVector\cf0 \strokec5  = [\cb1 \
+\cb3                 \cf13 \strokec13 FMagnitude\cf0 \strokec5  * rUnitVector[\cf14 \strokec14 0\cf0 \strokec5 ],\cb1 \
+\cb3                 \cf13 \strokec13 FMagnitude\cf0 \strokec5  * rUnitVector[\cf14 \strokec14 1\cf0 \strokec5 ],\cb1 \
+\cb3                 \cf13 \strokec13 FMagnitude\cf0 \strokec5  * rUnitVector[\cf14 \strokec14 2\cf0 \strokec5 ]\cb1 \
+\cb3             ];\cb1 \
+\cb3             \cb1 \
+\cb3             \cf12 \strokec12 return\cf0 \strokec5  \cf13 \strokec13 FVector\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         \cf9 \strokec9 // --- 4. RENDER & UI FUNCTIONS ---\cf0 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf0 \strokec5  formatNumber(num) \{\cb1 \
+\cb3             \cf9 \strokec9 // Use standard fixed notation for forces >= 0.1 N (like Earth)\cf0 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf0 \strokec5  (\cf13 \strokec13 Math\cf0 \strokec5 .abs(num) >= \cf14 \strokec14 0.1\cf0 \strokec5 ) \{\cb1 \
+\cb3                 \cf12 \strokec12 return\cf0 \strokec5  num.toFixed(\cf14 \strokec14 3\cf0 \strokec5 );\cb1 \
+\cb3             \}\cb1 \
+\cb3             \cf9 \strokec9 // Use scientific notation for forces < 0.1 N\cf0 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 return\cf0 \strokec5  num.toExponential(\cf14 \strokec14 3\cf0 \strokec5 );\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         \cf12 \strokec12 function\cf0 \strokec5  renderObjects() \{\cb1 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  fixedList = document.getElementById(\cf15 \strokec15 'fixedObjectsList'\cf0 \strokec5 );\cb1 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  customContainer = document.getElementById(\cf15 \strokec15 'customObjectsContainer'\cf0 \strokec5 );\cb1 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  noCustomObjects = document.getElementById(\cf15 \strokec15 'noCustomObjects'\cf0 \strokec5 );\cb1 \
+\cb3             \cb1 \
+\cb3             \cf9 \strokec9 // Clear existing lists\cf0 \cb1 \strokec5 \
+\cb3             fixedList.innerHTML = \cf15 \strokec15 ''\cf0 \strokec5 ;\cb1 \
+\cb3             customContainer.innerHTML = \cf15 \strokec15 ''\cf0 \strokec5 ;\cb1 \
+\
+\cb3             \cf9 \strokec9 // 1. Render Fixed Objects (no interaction needed)\cf0 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  fixedObjects = getFixedObjects(parseFloat(document.getElementById(\cf15 \strokec15 'personAltitude'\cf0 \strokec5 ).value) || \cf14 \strokec14 0\cf0 \strokec5 );\cb1 \
+\cb3             fixedObjects.forEach(obj => \{\cb1 \
+\cb3                 fixedList.innerHTML += \cf15 \strokec15 `\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf15 \cb3 \strokec15                     <li class="p-2 bg-gray-700 rounded-lg flex justify-between items-center text-sm">\cf0 \cb1 \strokec5 \
+\cf15 \cb3 \strokec15                         <span class="font-semibold text-\cf0 \strokec5 $\{obj.color\}\cf15 \strokec15 -300">\cf0 \strokec5 $\{obj.name\}\cf15 \strokec15 </span>\cf0 \cb1 \strokec5 \
+\cf15 \cb3 \strokec15                         <span class="text-gray-400">\cf0 \strokec5 $\{obj.mass.toExponential(\cf14 \strokec14 2\cf0 \strokec5 )\}\cf15 \strokec15  kg</span>\cf0 \cb1 \strokec5 \
+\cf15 \cb3 \strokec15                     </li>\cf0 \cb1 \strokec5 \
+\cf15 \cb3 \strokec15                 `\cf0 \strokec5 ;\cb1 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3             \});\cb1 \
+\cb3             \cb1 \
+\cb3             \cf9 \strokec9 // 2. Render Custom Objects (with delete buttons)\cf0 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf0 \strokec5  (customObjects.length === \cf14 \strokec14 0\cf0 \strokec5 ) \{\cb1 \
+\cb3                 customContainer.appendChild(noCustomObjects);\cb1 \
+\cb3                 noCustomObjects.classList.remove(\cf15 \strokec15 'hidden'\cf0 \strokec5 );\cb1 \
+\cb3             \} \cf12 \strokec12 else\cf0 \strokec5  \{\cb1 \
+\cb3                 noCustomObjects.classList.add(\cf15 \strokec15 'hidden'\cf0 \strokec5 );\cb1 \
+\cb3                 \cb1 \
+\cb3                 customObjects.forEach((obj, index) => \{\cb1 \
+\cb3                     \cf12 \strokec12 const\cf0 \strokec5  listItem = document.createElement(\cf15 \strokec15 'div'\cf0 \strokec5 );\cb1 \
+\cb3                     listItem.className = \cf15 \strokec15 'p-3 mb-2 bg-gray-700 rounded-lg flex flex-col sm:flex-row justify-between items-start sm:items-center border border-gray-600'\cf0 \strokec5 ;\cb1 \
+\cb3                     listItem.innerHTML = \cf15 \strokec15 `\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf15 \cb3 \strokec15                         <div>\cf0 \cb1 \strokec5 \
+\cf15 \cb3 \strokec15                             <p class="font-bold text-lg text-green-300">\cf0 \strokec5 $\{obj.name\}\cf15 \strokec15 </p>\cf0 \cb1 \strokec5 \
+\cf15 \cb3 \strokec15                             <p class="text-xs text-gray-400">Mass: \cf0 \strokec5 $\{obj.mass.toExponential(\cf14 \strokec14 2\cf0 \strokec5 )\}\cf15 \strokec15  kg</p>\cf0 \cb1 \strokec5 \
+\cf15 \cb3 \strokec15                             <p class="text-xs text-gray-400">Pos: (\cf0 \strokec5 $\{obj.x\}\cf15 \strokec15 m, \cf0 \strokec5 $\{obj.y\}\cf15 \strokec15 m, \cf0 \strokec5 $\{obj.z\}\cf15 \strokec15 m)</p>\cf0 \cb1 \strokec5 \
+\cf15 \cb3 \strokec15                         </div>\cf0 \cb1 \strokec5 \
+\cf15 \cb3 \strokec15                         <button data-index="\cf0 \strokec5 $\{index\}\cf15 \strokec15 " class="mt-2 sm:mt-0 text-xs bg-red-600 hover:bg-red-700 text-white font-semibold py-1 px-3 rounded-md transition duration-150 delete-btn">\cf0 \cb1 \strokec5 \
+\cf15 \cb3 \strokec15                             Remove\cf0 \cb1 \strokec5 \
+\cf15 \cb3 \strokec15                         </button>\cf0 \cb1 \strokec5 \
+\cf15 \cb3 \strokec15                     `\cf0 \strokec5 ;\cb1 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3                     customContainer.appendChild(listItem);\cb1 \
+\cb3                 \});\cb1 \
+\cb3                 \cb1 \
+\cb3                 \cf9 \strokec9 // Attach event listeners to delete buttons\cf0 \cb1 \strokec5 \
+\cb3                 document.querySelectorAll(\cf15 \strokec15 '.delete-btn'\cf0 \strokec5 ).forEach(button => \{\cb1 \
+\cb3                     button.addEventListener(\cf15 \strokec15 'click'\cf0 \strokec5 , (e) => \{\cb1 \
+\cb3                         \cf12 \strokec12 const\cf0 \strokec5  index = parseInt(e.target.dataset.index);\cb1 \
+\cb3                         customObjects.splice(index, \cf14 \strokec14 1\cf0 \strokec5 );\cb1 \
+\cb3                         window.runSimulation(); \cf9 \strokec9 // Call via window to ensure it's global\cf0 \cb1 \strokec5 \
+\cb3                     \});\cb1 \
+\cb3                 \});\cb1 \
+\cb3             \}\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         window.addObject = \cf12 \strokec12 function\cf0 \strokec5 () \{\cb1 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  name = document.getElementById(\cf15 \strokec15 'objName'\cf0 \strokec5 ).value.trim();\cb1 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  mass = parseFloat(document.getElementById(\cf15 \strokec15 'objMass'\cf0 \strokec5 ).value);\cb1 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  x = parseFloat(document.getElementById(\cf15 \strokec15 'objX'\cf0 \strokec5 ).value);\cb1 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  y = parseFloat(document.getElementById(\cf15 \strokec15 'objY'\cf0 \strokec5 ).value);\cb1 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  z = parseFloat(document.getElementById(\cf15 \strokec15 'objZ'\cf0 \strokec5 ).value);\cb1 \
+\
+\cb3             \cf9 \strokec9 // Replaced alert() with console.error as per instructions\cf0 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf0 \strokec5  (!name || isNaN(mass) || mass <= \cf14 \strokec14 0\cf0 \strokec5  || isNaN(x) || isNaN(y) || isNaN(z)) \{\cb1 \
+\cb3                 console.error(\cf15 \strokec15 "Please ensure all fields are valid and Mass is positive."\cf0 \strokec5 );\cb1 \
+\cb3                 \cf12 \strokec12 return\cf0 \strokec5 ;\cb1 \
+\cb3             \}\cb1 \
+\
+\cb3             customObjects.push(\{ name, mass, x, y, z \});\cb1 \
+\cb3             \cb1 \
+\cb3             \cf9 \strokec9 // Reset input fields\cf0 \cb1 \strokec5 \
+\cb3             document.getElementById(\cf15 \strokec15 'objName'\cf0 \strokec5 ).value = \cf15 \strokec15 ''\cf0 \strokec5 ;\cb1 \
+\cb3             document.getElementById(\cf15 \strokec15 'objMass'\cf0 \strokec5 ).value = \cf15 \strokec15 '1000'\cf0 \strokec5 ; \cb1 \
+\cb3             document.getElementById(\cf15 \strokec15 'objX'\cf0 \strokec5 ).value = \cf15 \strokec15 '10'\cf0 \strokec5 ;\cb1 \
+\cb3             document.getElementById(\cf15 \strokec15 'objY'\cf0 \strokec5 ).value = \cf15 \strokec15 '0'\cf0 \strokec5 ;\cb1 \
+\cb3             document.getElementById(\cf15 \strokec15 'objZ'\cf0 \strokec5 ).value = \cf15 \strokec15 '0'\cf0 \strokec5 ;\cb1 \
+\
+\cb3             window.runSimulation();\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         window.runSimulation = \cf12 \strokec12 function\cf0 \strokec5 () \{\cb1 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  personMass = parseFloat(document.getElementById(\cf15 \strokec15 'personMass'\cf0 \strokec5 ).value) || \cf14 \strokec14 0\cf0 \strokec5 ;\cb1 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  personAltitude = parseFloat(document.getElementById(\cf15 \strokec15 'personAltitude'\cf0 \strokec5 ).value) || \cf14 \strokec14 0\cf0 \strokec5 ;\cb1 \
+\cb3             \cb1 \
+\cb3             \cf12 \strokec12 let\cf0 \strokec5  \cf13 \strokec13 F_net\cf0 \strokec5  = [\cf14 \strokec14 0.0\cf0 \strokec5 , \cf14 \strokec14 0.0\cf0 \strokec5 , \cf14 \strokec14 0.0\cf0 \strokec5 ]; \cf9 \strokec9 // [Fx, Fy, Fz]\cf0 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf9 \strokec9 // 1. Calculate Forces from Fixed Objects\cf0 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  fixedObjects = getFixedObjects(personAltitude);\cb1 \
+\cb3             fixedObjects.forEach(obj => \{\cb1 \
+\cb3                 \cf12 \strokec12 const\cf0 \strokec5  \cf13 \strokec13 F_i\cf0 \strokec5  = calculateGravitationalForce(personMass, obj.mass, obj.pos);\cb1 \
+\cb3                 \cf13 \strokec13 F_net\cf0 \strokec5 [\cf14 \strokec14 0\cf0 \strokec5 ] += \cf13 \strokec13 F_i\cf0 \strokec5 [\cf14 \strokec14 0\cf0 \strokec5 ];\cb1 \
+\cb3                 \cf13 \strokec13 F_net\cf0 \strokec5 [\cf14 \strokec14 1\cf0 \strokec5 ] += \cf13 \strokec13 F_i\cf0 \strokec5 [\cf14 \strokec14 1\cf0 \strokec5 ];\cb1 \
+\cb3                 \cf13 \strokec13 F_net\cf0 \strokec5 [\cf14 \strokec14 2\cf0 \strokec5 ] += \cf13 \strokec13 F_i\cf0 \strokec5 [\cf14 \strokec14 2\cf0 \strokec5 ];\cb1 \
+\cb3             \});\cb1 \
+\
+\cb3             \cf9 \strokec9 // 2. Calculate Forces from Custom Objects\cf0 \cb1 \strokec5 \
+\cb3             customObjects.forEach(obj => \{\cb1 \
+\cb3                 \cf12 \strokec12 const\cf0 \strokec5  posVector = [obj.x, obj.y, obj.z];\cb1 \
+\cb3                 \cf12 \strokec12 const\cf0 \strokec5  \cf13 \strokec13 F_i\cf0 \strokec5  = calculateGravitationalForce(personMass, obj.mass, posVector);\cb1 \
+\cb3                 \cf13 \strokec13 F_net\cf0 \strokec5 [\cf14 \strokec14 0\cf0 \strokec5 ] += \cf13 \strokec13 F_i\cf0 \strokec5 [\cf14 \strokec14 0\cf0 \strokec5 ];\cb1 \
+\cb3                 \cf13 \strokec13 F_net\cf0 \strokec5 [\cf14 \strokec14 1\cf0 \strokec5 ] += \cf13 \strokec13 F_i\cf0 \strokec5 [\cf14 \strokec14 1\cf0 \strokec5 ];\cb1 \
+\cb3                 \cf13 \strokec13 F_net\cf0 \strokec5 [\cf14 \strokec14 2\cf0 \strokec5 ] += \cf13 \strokec13 F_i\cf0 \strokec5 [\cf14 \strokec14 2\cf0 \strokec5 ];\cb1 \
+\cb3             \});\cb1 \
+\cb3             \cb1 \
+\cb3             \cf9 \strokec9 // 3. Update UI\cf0 \cb1 \strokec5 \
+\cb3             renderObjects();\cb1 \
+\
+\cb3             \cf12 \strokec12 const\cf0 \strokec5  magnitude = \cf13 \strokec13 Math\cf0 \strokec5 .sqrt(\cf13 \strokec13 F_net\cf0 \strokec5 [\cf14 \strokec14 0\cf0 \strokec5 ]**\cf14 \strokec14 2\cf0 \strokec5  + \cf13 \strokec13 F_net\cf0 \strokec5 [\cf14 \strokec14 1\cf0 \strokec5 ]**\cf14 \strokec14 2\cf0 \strokec5  + \cf13 \strokec13 F_net\cf0 \strokec5 [\cf14 \strokec14 2\cf0 \strokec5 ]**\cf14 \strokec14 2\cf0 \strokec5 );\cb1 \
+\cb3             \cb1 \
+\cb3             document.getElementById(\cf15 \strokec15 'netForceMagnitude'\cf0 \strokec5 ).textContent = \cf15 \strokec15 `\cf0 \strokec5 $\{formatNumber(magnitude)\}\cf15 \strokec15  N`\cf0 \strokec5 ;\cb1 \
+\cb3             document.getElementById(\cf15 \strokec15 'netForceVector'\cf0 \strokec5 ).textContent = \cf15 \strokec15 `(\cf0 \strokec5 $\{formatNumber(\cf13 \strokec13 F_net\cf0 \strokec5 [\cf14 \strokec14 0\cf0 \strokec5 ])\}\cf15 \strokec15 , \cf0 \strokec5 $\{formatNumber(\cf13 \strokec13 F_net\cf0 \strokec5 [\cf14 \strokec14 1\cf0 \strokec5 ])\}\cf15 \strokec15 , \cf0 \strokec5 $\{formatNumber(\cf13 \strokec13 F_net\cf0 \strokec5 [\cf14 \strokec14 2\cf0 \strokec5 ])\}\cf15 \strokec15 ) N`\cf0 \strokec5 ;\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         \cf9 \strokec9 // --- 5. INITIALIZATION ---\cf0 \cb1 \strokec5 \
+\cb3         window.onload = () => \{\cb1 \
+\cb3             document.getElementById(\cf15 \strokec15 'addObjectBtn'\cf0 \strokec5 ).addEventListener(\cf15 \strokec15 'click'\cf0 \strokec5 , window.addObject);\cb1 \
+\cb3             window.runSimulation(); \cf9 \strokec9 // Run initial calculation and render fixed objects\cf0 \cb1 \strokec5 \
+\cb3         \};\cb1 \
+\cb3         \})();\cb1 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf7 \strokec7 body\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 </\cf7 \strokec7 html\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+}
